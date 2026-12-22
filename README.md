@@ -1,31 +1,36 @@
-# Hi, I'm Pahezara 👋
+<a href="https://www.ceylailabs.com"><img src="assets/header.svg" width="100%" alt="Lakindu Pahesara. Software, AI and the web."></a>
 
-I'm a Freelance Web & App Developer since 2022 and a BSc Data Science undergraduate focused on AI/ML, data science, and full-stack AI-powered applications.
+I design, build and look after software for businesses in Sri Lanka at [**Ceylai Labs**](https://www.ceylailabs.com), and I build AI systems from the model up to the interface. I have been shipping web and app projects since 2022, with a background in data science (BSc (Hons), University of Plymouth).
 
-## What I Build
-- AI-powered web and app solutions
-- Machine learning applications
-- Data science dashboards
-- Full-stack web applications
-- Computer vision and NLP projects
+## Products
 
-## Current Focus
-- Python, SQL, Statistics
-- Machine Learning and Deep Learning
-- FastAPI, React, Node.js
-- MLOps and cloud deployment
-- LLMs, RAG, and AI agents
+**[Northlight Space](https://www.northlightspace.com)**<br>
+Channel manager and booking system for Sri Lankan hotels and villas. Booking.com, Airbnb, Agoda, the property's own website and phone bookings, all in one calendar.
 
-## Featured Projects
-- AI Bookshop List Recognition System
-- Customer Churn Prediction ML App
-- AI Fitness Coach App
-- LLM Business Chatbot with RAG
-- Stroke Emergency AI Triage System
+**[Pehesara Book Shop](https://pehesara.com)**<br>
+Online store for school books and stationery. Parents send a photo of a booklist, or tick off a ready-made grade list, and order in one go.
 
-## Tech Stack
-Python | SQL | Pandas | NumPy | Scikit-learn | PyTorch | FastAPI | React | Node.js | PostgreSQL | MongoDB | Docker | Git
+## Open source and research
 
-## Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/lakindu-pahesara)
-- [Email](mailto:sajlpahesara@gmail.com)
+**[AI Stroke Triage System](https://github.com/Pahezara/AI-Stroke-Triage-System)**<br>
+Haemorrhage classification on CT (EfficientNet-B0, mean AUC 0.9878) and lesion segmentation on MRI (3D U-Net, Dice 0.5524), with Grad-CAM explanations and PDF reports. Research prototype, not for clinical use.<br>
+`PyTorch` `MONAI` `FastAPI` `React`
+
+**[Bilingual Mental Wellness Chatbot](https://github.com/Pahezara/ai-mental-wellness-chatbot)**<br>
+Supportive conversation in Sinhala and English, combining emotion recognition, risk assessment and a QLoRA fine-tuned Qwen2.5-7B running locally.<br>
+`Transformers` `Ollama` `FastAPI` `TypeScript`
+
+## What I work with
+
+| | |
+|:--|:--|
+| **AI and data** | Python, PyTorch, scikit-learn, Pandas, NumPy, SQL, LLM fine-tuning, RAG |
+| **Web and apps** | TypeScript, React, Next.js, Astro, Tailwind CSS |
+| **Backend** | FastAPI, Node.js, PostgreSQL, MongoDB |
+| **Delivery** | Docker, Git, Vercel |
+
+<sub>Most of my client and product work lives in private repositories.</sub>
+
+## Start a project
+
+[ceylailabs.com](https://www.ceylailabs.com) &nbsp;·&nbsp; [contact@ceylailabs.com](mailto:contact@ceylailabs.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lakindu-pahesara)
