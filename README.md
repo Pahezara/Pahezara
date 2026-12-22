@@ -22,12 +22,12 @@ Supportive conversation in Sinhala and English, combining emotion recognition, r
 
 ## What I work with
 
-| | |
-|:--|:--|
-| **AI and data** | Python, PyTorch, scikit-learn, Pandas, NumPy, SQL, LLM fine-tuning, RAG |
-| **Web and apps** | TypeScript, React, Next.js, Astro, Tailwind CSS |
-| **Backend** | FastAPI, Node.js, PostgreSQL, MongoDB |
-| **Delivery** | Docker, Git, Vercel |
+<table>
+<tr><td><b>AI and data</b></td><td>Python, PyTorch, scikit-learn, Pandas, NumPy, SQL, LLM fine-tuning, RAG</td></tr>
+<tr><td><b>Web and apps</b></td><td>TypeScript, React, Next.js, Astro, Tailwind CSS</td></tr>
+<tr><td><b>Backend</b></td><td>FastAPI, Node.js, PostgreSQL, MongoDB</td></tr>
+<tr><td><b>Delivery</b></td><td>Docker, Git, Vercel</td></tr>
+</table>
 
 <sub>Most of my client and product work lives in private repositories.</sub>
 
